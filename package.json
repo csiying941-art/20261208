@@ -1,0 +1,13 @@
+{
+  "name": "three-p5-multiplayer-server",
+  "version": "1.0.0",
+  "description": "使用 Express 與 Socket.io 的 Three.js / p5.js 3D 多人遊戲伺服器（純記憶體）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
